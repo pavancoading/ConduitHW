@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-05T08:22:22 IST" name="Default suite" finished-at="2026-03-05T08:22:32 IST" duration-ms="10492">
+    <groups>
+    </groups>
+    <test started-at="2026-03-05T08:22:22 IST" name="Default test" finished-at="2026-03-05T08:22:32 IST" duration-ms="10492">
+      <class name="testScripts.CRUDArticleTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testScripts.CRUDArticleTest@206a70ef]" started-at="2026-03-05T08:22:22 IST" name="setup" finished-at="2026-03-05T08:22:27 IST" duration-ms="5259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validLogInTest()[pri:1, instance:testScripts.CRUDArticleTest@206a70ef]" started-at="2026-03-05T08:22:27 IST" name="validLogInTest" finished-at="2026-03-05T08:22:28 IST" duration-ms="808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogInTest -->
+        <test-method signature="articleTest()[pri:2, instance:testScripts.CRUDArticleTest@206a70ef]" started-at="2026-03-05T08:22:28 IST" name="articleTest" finished-at="2026-03-05T08:22:30 IST" duration-ms="1938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- articleTest -->
+        <test-method signature="editTest()[pri:3, instance:testScripts.CRUDArticleTest@206a70ef]" started-at="2026-03-05T08:22:30 IST" name="editTest" finished-at="2026-03-05T08:22:31 IST" duration-ms="1541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- editTest -->
+        <test-method signature="deleteTest()[pri:4, instance:testScripts.CRUDArticleTest@206a70ef]" started-at="2026-03-05T08:22:31 IST" name="deleteTest" finished-at="2026-03-05T08:22:32 IST" duration-ms="803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteTest -->
+      </class> <!-- testScripts.CRUDArticleTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
